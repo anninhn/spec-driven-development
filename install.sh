@@ -3,7 +3,7 @@
 # Usage: curl -fsSL https://raw.githubusercontent.com/<USER>/spec-driven-development/main/install.sh | sh
 set -e
 
-REPO_BASE="https://raw.githubusercontent.com/ninhnguyen/spec-driven-development/main"
+REPO_BASE="https://raw.githubusercontent.com/anninhn/spec-driven-development/main"
 SKILLS_DIR="$HOME/.claude/skills"
 
 install_skill() {

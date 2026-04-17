@@ -8,7 +8,7 @@ Three skills that bring structured, phase-based development to any project using
 
 ```bash
 # Install (one line)
-curl -fsSL https://raw.githubusercontent.com/ninhnguyen/spec-driven-development/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/anninhn/spec-driven-development/main/install.sh | sh
 ```
 
 Then in any project, start SDD:
@@ -115,7 +115,7 @@ your-project/
 ## Uninstall
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ninhnguyen/spec-driven-development/main/uninstall.sh | sh
+curl -fsSL https://raw.githubusercontent.com/anninhn/spec-driven-development/main/uninstall.sh | sh
 ```
 
 Removes the three skills from `~/.claude/skills/`. Your projects' `CLAUDE.md` and `constitution/` files are untouched.
@@ -123,7 +123,7 @@ Removes the three skills from `~/.claude/skills/`. Your projects' `CLAUDE.md` an
 ## Manual Install
 
 ```bash
-git clone https://github.com/ninhnguyen/spec-driven-development.git
+git clone https://github.com/anninhn/spec-driven-development.git
 cd spec-driven-development
 ./install.sh
 ```
@@ -133,7 +133,7 @@ cd spec-driven-development
 Re-run the install command. Skills are overwritten with the latest version:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ninhnguyen/spec-driven-development/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/anninhn/spec-driven-development/main/install.sh | sh
 ```
 
 ## Requirements
